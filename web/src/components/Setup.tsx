@@ -39,8 +39,8 @@ export const SetupPanel = forwardRef<HTMLTextAreaElement, { value: string; probl
               <li key={i}>
                 <button type="button" className="line-btn mono" onClick={() => onLine(p.line)}>
                   line {p.line}
-                </button>{' '}
-                {p.message}
+                </button>
+                <span>{p.message}</span>
               </li>
             ))}
           </ul>

@@ -14,12 +14,12 @@ export function Services({ budget }: { budget: Budget }) {
             <tr>
               <th scope="col">Service</th>
               <th scope="col" className="num">Pool per process</th>
+              <th scope="col" className="num">Pool it needs</th>
               <th scope="col" className="num">Now</th>
               <th scope="col" className="num">At max</th>
               <th scope="col" className="num">Deploying</th>
               <th scope="col" className="num">Busy on average</th>
               <th scope="col" className="num">Requests that wait</th>
-              <th scope="col" className="num">Pool it needs</th>
             </tr>
           </thead>
           <tbody>
@@ -37,14 +37,20 @@ export function Services({ budget }: { budget: Budget }) {
                     {s.pool}
                     <span className="of"> for {s.threads} {s.threads === 1 ? 'thread' : 'threads'}</span>
                   </td>
+                  <td className={`num mono${x.needed > x.usable ? ' is-diff' : ''}`}>
+                    {x.needed}
+                    {x.needed > x.usable && <span className="of"> (has {x.usable})</span>}
+                  </td>
                   <td className="num mono">{x.conns.now}</td>
                   <td className="num mono">{x.conns.peak}</td>
                   <td className="num mono">{x.conns.deploy}</td>
                   <td className="num mono">
                     {x.load.busy.toFixed(1)} <span className="of">of {x.usable}</span>
                   </td>
-                  <td className={`num mono${waits ? ' is-wait' : ''}`}>{Number.isFinite(x.load.waitMs) ? pct(x.load.waitChance) : 'all'}</td>
-                  <td className={`num mono${x.needed > x.usable ? ' is-diff' : ''}`}>{x.needed}</td>
+                  <td className={`num mono${waits ? ' is-wait' : ''}`}>
+                    {Number.isFinite(x.load.waitMs) ? pct(x.load.waitChance) : 'all'}
+                    {waits && <span className="of"> too many</span>}
+                  </td>
                 </tr>
               )
             })}

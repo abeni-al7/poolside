@@ -316,8 +316,11 @@ a {
 }
 
 .problems {
+  display: grid;
+  gap: var(--s-2);
   margin: 0;
-  padding: var(--s-2) var(--s-3) var(--s-2) var(--s-6);
+  padding: var(--s-2) var(--s-3);
+  list-style: none;
   border: 1px solid var(--ink);
   background: var(--sheet-2);
   font-size: 0.9375rem;
@@ -699,13 +702,20 @@ a {
 }
 
 .line-btn {
-  min-height: 44px;
+  position: relative;
+  min-height: 26px;
   padding: 0 var(--s-2);
   border: 1px solid var(--ink-3);
   background: var(--sheet);
   color: var(--ink);
   font-size: 0.75rem;
   cursor: pointer;
+}
+
+.line-btn::before {
+  content: '';
+  position: absolute;
+  inset: -9px -2px;
 }
 
 .line-btn:hover {
@@ -778,14 +788,12 @@ a {
 
 .house {
   display: block;
-  max-width: 100%;
-  height: auto;
 }
 
 .row-n {
   fill: var(--ink-3);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .row-n.is-over {
@@ -818,9 +826,28 @@ a {
   stroke-width: 1.5;
 }
 
-.seat.is-over {
+.seat-frame {
+  fill: var(--paper);
   stroke: var(--red);
-  stroke-width: 2.5;
+  stroke-width: 2;
+}
+
+.seat-inner {
+  stroke: none;
+}
+
+.refused-n {
+  color: var(--red-ink);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.refused-n.is-taken {
+  color: var(--ink-2);
+}
+
+.swatch.is-headroom.is-taken {
+  background: var(--blk-0);
 }
 
 .seat.is-pooler {
@@ -881,8 +908,16 @@ a {
 }
 
 .swatch.is-over {
+  display: inline-grid;
+  place-items: center;
   border: 2px solid var(--red);
   background: var(--paper);
+}
+
+.swatch.is-over span {
+  width: 4px;
+  height: 4px;
+  background: var(--ink-3);
 }
 
 .plate {
@@ -921,6 +956,9 @@ a {
 }
 
 .services tbody th {
+  position: sticky;
+  left: 0;
+  background: var(--sheet);
   white-space: nowrap;
 }
 
@@ -949,11 +987,7 @@ a {
   font-weight: 700;
 }
 
-.services td.is-wait {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-}
+
 
 @media (max-width: 760px) {
   .coupons {
@@ -991,4 +1025,11 @@ a {
     opacity: 0;
     transform: translateY(-6px);
   }
+}
+
+.problems li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--s-2);
 }

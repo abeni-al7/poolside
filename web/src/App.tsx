@@ -154,16 +154,39 @@ export function App() {
         </div>
         <div className="col-right">
           {!has ? (
-            <section className="panel empty-state">
-              <h2>Describe the database and its services</h2>
-              <p>Write max_connections and each service’s instances, processes, pool and traffic, or open one of the examples.</p>
-            </section>
+            report.problems.length ? (
+              <section className="panel empty-state" aria-labelledby="problems-h">
+                <h2 id="problems-h">
+                  The setup has {report.problems.length} {report.problems.length === 1 ? 'problem' : 'problems'}
+                </h2>
+                <ul className="problems">
+                  {report.problems.slice(0, 8).map((p, i) => (
+                    <li key={i}>
+                      <button type="button" className="line-btn mono" onClick={() => goToLine(p.line)}>
+                        line {p.line}
+                      </button>
+                      <span>{p.message}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ) : (
+              <section className="panel empty-state">
+                <h2>Describe the database and its services</h2>
+                <p>Write max_connections and each service’s instances, processes, pool and traffic.</p>
+                <p>
+                  <button type="button" className="btn btn-ink" onClick={() => openExample(FIRST.id)}>
+                    Open the shop example
+                  </button>
+                </p>
+              </section>
+            )
           ) : (
             <>
               <VerdictBand report={report} />
               <HouseChart budget={report.budget!} scene={scene} onScene={setScene} />
-              <Findings report={report} lit={lit} onLine={goToLine} />
               <Services budget={report.budget!} />
+              <Findings report={report} lit={lit} onLine={goToLine} />
             </>
           )}
         </div>
