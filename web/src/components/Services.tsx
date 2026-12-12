@@ -2,6 +2,8 @@ import type { Budget } from '@poolside/core'
 import { pct } from '../lib/view.ts'
 
 export function Services({ budget }: { budget: Budget }) {
+  // Same colour numbering as the house: services behind PgBouncer share the pooler's block.
+  const direct = budget.services.filter((x) => !x.service.viaBouncer).map((x) => x.service.name)
   return (
     <section className="panel" id="services" aria-labelledby="services-h">
       <h2 id="services-h" className="panel-title">
@@ -23,13 +25,14 @@ export function Services({ budget }: { budget: Budget }) {
             </tr>
           </thead>
           <tbody>
-            {budget.services.map((x, k) => {
+            {budget.services.map((x) => {
+              const k = direct.indexOf(x.service.name)
               const s = x.service
               const waits = x.load.waitChance >= 0.05 || !Number.isFinite(x.load.waitMs)
               return (
                 <tr key={s.name}>
                   <th scope="row">
-                    <span className={`swatch b${k % 6}`} aria-hidden="true" />
+                    <span className={k < 0 ? 'swatch is-pooler' : `swatch b${k % 6}`} aria-hidden="true" />
                     <span className="mono">{s.name}</span>
                     {s.viaBouncer && <span className="via">via PgBouncer</span>}
                   </th>

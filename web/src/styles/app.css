@@ -42,7 +42,6 @@ code,
 }
 
 code {
-  font-size: 0.8125rem;
   overflow-wrap: anywhere;
 }
 
@@ -132,16 +131,7 @@ a {
 }
 
 .btn-ink:hover:not(:disabled) {
-  background: var(--shell);
-}
-
-.btn-quiet {
-  border-color: var(--ink-3);
-  color: var(--ink);
-}
-
-.btn-quiet:hover:not(:disabled) {
-  background: var(--sheet-2);
+  background: var(--shell-2);
 }
 
 .menu-wrap {
@@ -280,7 +270,8 @@ a {
 
 .code-input:focus {
   border-color: var(--ink);
-  outline: none;
+  outline: 2px solid var(--ink);
+  outline-offset: 0;
 }
 
 .link-btn {
@@ -312,7 +303,8 @@ a {
 .text-input:focus,
 .mono-input:focus {
   border-color: var(--ink);
-  outline: none;
+  outline: 2px solid var(--ink);
+  outline-offset: 0;
 }
 
 .problems {
@@ -350,7 +342,7 @@ a {
 .verdict {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  border-color: var(--ink);
+  border: 2px solid var(--ink);
 }
 
 .verdict-text {
@@ -507,7 +499,7 @@ a {
 
 /* Code views. */
 .code-input {
-  height: 300px;
+  height: 520px;
 }
 
 @media (max-width: 900px) {
@@ -515,7 +507,7 @@ a {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  /* One column: the reading first, then the documents, then share and explain. */
+  /* One column: the reading first, then the setup, then share and explain. */
   .col-left,
   .col-right {
     display: contents;
@@ -539,7 +531,7 @@ a {
   }
 
   .code-input {
-    height: 160px;
+    height: 220px;
   }
 }
 
@@ -601,40 +593,19 @@ a {
   }
 }
 
-.doc-meta {
-  margin-left: var(--s-3);
-  color: var(--ink-2);
-  font-size: 0.75rem;
-  font-weight: 400;
-}
-
-.code-input {
-  height: 520px;
-}
-
 .verdict-facts div.has-over dd {
   color: var(--red-ink);
-}
-
-/* The verdict as an overhead sign: a framed band led by one word. */
-.verdict {
-  border: 2px solid var(--ink);
 }
 
 .sign-word {
   font-family: var(--sans);
   font-size: clamp(2.5rem, 4vw, 3.5rem);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1;
 }
 
 .verdict.is-over .sign-word {
   color: var(--red-ink);
-}
-
-.verdict-facts dd {
-  font-family: var(--sans);
-  font-variant-numeric: tabular-nums;
 }
 
 /* Findings. */
@@ -697,7 +668,7 @@ a {
 }
 
 .grade-note {
-  border-color: var(--rule);
+  border-color: var(--ink-3);
   color: var(--ink-2);
 }
 
@@ -726,8 +697,7 @@ a {
   font-weight: 700;
 }
 
-.finding-why,
-.finding-proof {
+.finding-why {
   color: var(--ink-2);
 }
 
@@ -771,7 +741,7 @@ a {
 }
 
 .coupon.is-on.is-over strong {
-  color: #ffb3ae;
+  color: var(--red-on-ink);
 }
 
 .over-text {
@@ -847,15 +817,16 @@ a {
 }
 
 .swatch.is-headroom.is-taken {
-  background: var(--blk-0);
+  background: repeating-linear-gradient(45deg, var(--ink-3) 0 2px, var(--paper) 2px 4px);
 }
 
-.seat.is-pooler {
-  fill: var(--on-shell-2);
+.seat.is-pooler,
+.seat-inner.is-pooler {
+  fill: var(--pooler);
 }
 
 .swatch.is-pooler {
-  background: var(--on-shell-2);
+  background: var(--pooler);
 }
 
 .wall {
@@ -1020,12 +991,6 @@ a {
   }
 }
 
-@keyframes slide-out {
-  from {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-}
 
 .problems li {
   display: grid;

@@ -7,7 +7,7 @@
   --chart: #eef1f4;
   --rule: #c4c9d1;
   --rule-2: #e0e3e8;
-  --seat-rule: #9aa2ae;
+  --seat-rule: #7d8693;
 
   --ink: #1c2330;
   --ink-2: #444c59;
@@ -31,7 +31,10 @@
   /* Overbooked red: connections Postgres refuses, and findings that cause it. Only that. */
   --red: #c62f2a;
   --red-ink: #a32520;
-  --red-tint: #f9e0de;
+  /* Over-limit numbers on the ink coupon. */
+  --red-on-ink: #ffb3ae;
+  /* The PgBouncer block: one neutral, not a service colour. */
+  --pooler: #6b7686;
 
   --sans: 'Hanken Grotesk', system-ui, sans-serif;
   --mono: 'Azeret Mono', ui-monospace, monospace;

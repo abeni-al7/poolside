@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T19:25:49+00:00",
+  "title": "Design System: Poolside",
+  "extensions": {
+    "colorMeta": {
+      "shell": {
+        "role": "primary",
+        "displayName": "Box-Office Ink",
+        "canonical": "#1c2330",
+        "oklch": "oklch(25.5% 0.027 263)",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252b",
+          "#3d424c",
+          "#5a626f",
+          "#7b8391",
+          "#9fa5b1",
+          "#c5c9d2",
+          "#eceff3"
+        ]
+      },
+      "shell-2": {
+        "role": "primary",
+        "displayName": "Ink, Lit",
+        "canonical": "#2f3846",
+        "oklch": "oklch(33.8% 0.028 259)",
+        "tonalRamp": [
+          "#090b0e",
+          "#21252c",
+          "#3c424c",
+          "#596270",
+          "#7a8392",
+          "#9ea6b1",
+          "#c4c9d2",
+          "#ebeff4"
+        ]
+      },
+      "shell-tint": {
+        "role": "primary",
+        "displayName": "Ink Tint",
+        "canonical": "#e4e8ee",
+        "oklch": "oklch(93.0% 0.009 258)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#404245",
+          "#5e6166",
+          "#7f8387",
+          "#a3a5a9",
+          "#c7c9cc",
+          "#edeef0"
+        ]
+      },
+      "on-shell": {
+        "role": "primary",
+        "displayName": "Band Lettering",
+        "canonical": "#eef1f4",
+        "oklch": "oklch(95.7% 0.005 248)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404244",
+          "#5f6164",
+          "#808385",
+          "#a3a5a7",
+          "#c8c9cb",
+          "#eeeeef"
+        ]
+      },
+      "on-shell-2": {
+        "role": "primary",
+        "displayName": "Band Lettering, Dim",
+        "canonical": "#b8c0cc",
+        "oklch": "oklch(80.5% 0.019 258)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#22252a",
+          "#3e4249",
+          "#5b626b",
+          "#7c838d",
+          "#a0a5ad",
+          "#c5c9cf",
+          "#eceff2"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Overbooked Red",
+        "canonical": "#c62f2a",
+        "oklch": "oklch(54.4% 0.188 28)",
+        "tonalRamp": [
+          "#1c0202",
+          "#480b09",
+          "#781a16",
+          "#ad2924",
+          "#d45046",
+          "#eb8377",
+          "#ffb3a9",
+          "#ffe2dc"
+        ]
+      },
+      "red-ink": {
+        "role": "secondary",
+        "displayName": "Overbooked Red Ink",
+        "canonical": "#a32520",
+        "oklch": "oklch(47.1% 0.163 28)",
+        "tonalRamp": [
+          "#1a0303",
+          "#44110e",
+          "#72231d",
+          "#a4362e",
+          "#cb5a4f",
+          "#e3897e",
+          "#f8b6ad",
+          "#ffe4de"
+        ]
+      },
+      "blk-0": {
+        "role": "tertiary",
+        "displayName": "Box Teal",
+        "canonical": "#2f7d7a",
+        "oklch": "oklch(54.1% 0.075 192)",
+        "tonalRamp": [
+          "#020e0d",
+          "#0c2b29",
+          "#1a4b49",
+          "#2a6d6b",
+          "#4e8f8c",
+          "#7fb0ad",
+          "#afd1cf",
+          "#e0f3f2"
+        ]
+      },
+      "blk-1": {
+        "role": "tertiary",
+        "displayName": "Box Plum",
+        "canonical": "#7a4a7a",
+        "oklch": "oklch(48.2% 0.094 327)",
+        "tonalRamp": [
+          "#110711",
+          "#311d31",
+          "#543554",
+          "#7b4f7a",
+          "#9d709d",
+          "#bb97bb",
+          "#dabfd9",
+          "#f8e9f8"
+        ]
+      },
+      "blk-2": {
+        "role": "tertiary",
+        "displayName": "Box Ochre",
+        "canonical": "#8a6414",
+        "oklch": "oklch(52.9% 0.102 80)",
+        "tonalRamp": [
+          "#110a01",
+          "#312204",
+          "#553d0d",
+          "#7c5b17",
+          "#9f7c3d",
+          "#bca172",
+          "#dac6a6",
+          "#f8edda"
+        ]
+      },
+      "blk-3": {
+        "role": "tertiary",
+        "displayName": "Box Slate Blue",
+        "canonical": "#44608f",
+        "oklch": "oklch(48.8% 0.083 260)",
+        "tonalRamp": [
+          "#060b15",
+          "#1a2538",
+          "#304260",
+          "#48628c",
+          "#6883af",
+          "#91a6ca",
+          "#bacae4",
+          "#e6effe"
+        ]
+      },
+      "blk-4": {
+        "role": "tertiary",
+        "displayName": "Box Moss",
+        "canonical": "#5e6f3a",
+        "oklch": "oklch(51.4% 0.079 124)",
+        "tonalRamp": [
+          "#090d04",
+          "#212813",
+          "#3c4725",
+          "#59683a",
+          "#7a8a5a",
+          "#9eab86",
+          "#c4ceb3",
+          "#ebf1e2"
+        ]
+      },
+      "blk-5": {
+        "role": "tertiary",
+        "displayName": "Box Clay",
+        "canonical": "#9a5a44",
+        "oklch": "oklch(53.6% 0.091 40)",
+        "tonalRamp": [
+          "#140804",
+          "#371d14",
+          "#5e3628",
+          "#88503d",
+          "#ad715d",
+          "#c89888",
+          "#e3c0b4",
+          "#fee9e2"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#e3e6ea",
+        "oklch": "oklch(92.4% 0.006 255)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404244",
+          "#5f6164",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#eeeeef"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#fbfbfc",
+        "oklch": "oklch(98.8% 0.001 286)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616162",
+          "#828283",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeef"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Sheet, Shaded",
+        "canonical": "#f0f2f5",
+        "oklch": "oklch(96.0% 0.005 258)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a4a5a7",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "chart": {
+        "role": "neutral",
+        "displayName": "Chart Paper",
+        "canonical": "#eef1f4",
+        "oklch": "oklch(95.7% 0.005 248)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404244",
+          "#5f6164",
+          "#808385",
+          "#a3a5a7",
+          "#c8c9cb",
+          "#eeeeef"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#c4c9d1",
+        "oklch": "oklch(83.4% 0.012 260)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232528",
+          "#3f4247",
+          "#5e6168",
+          "#7e8389",
+          "#a2a5aa",
+          "#c7c9cd",
+          "#edeef1"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#e0e3e8",
+        "oklch": "oklch(91.5% 0.008 261)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cb",
+          "#eeeef0"
+        ]
+      },
+      "seat-rule": {
+        "role": "neutral",
+        "displayName": "Seat Rule",
+        "canonical": "#9aa2ae",
+        "oklch": "oklch(71.0% 0.020 258)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#22252a",
+          "#3e4249",
+          "#5b626c",
+          "#7c838d",
+          "#a0a5ae",
+          "#c5c9cf",
+          "#eceff2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1c2330",
+        "oklch": "oklch(25.5% 0.027 263)",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252b",
+          "#3d424c",
+          "#5a626f",
+          "#7b8391",
+          "#9fa5b1",
+          "#c5c9d2",
+          "#eceff3"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#444c59",
+        "oklch": "oklch(41.4% 0.024 260)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#22252b",
+          "#3d424b",
+          "#5a626e",
+          "#7b8390",
+          "#9fa5b0",
+          "#c5c9d1",
+          "#eceff3"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#5d6573",
+        "oklch": "oklch(50.5% 0.024 262)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#22252b",
+          "#3d424b",
+          "#5a626e",
+          "#7b8390",
+          "#9fa5b0",
+          "#c5c9d1",
+          "#eceff3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "sign": {
+        "displayName": "Sign",
+        "purpose": "The verdict's one word above the sentence; red ink when overbooked."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The wordmark and the empty-state heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "The three verdict counts."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "body-sm": {
+        "displayName": "Body Sm",
+        "purpose": "Hints, example story, problems, citation summaries, footer."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every button; tabs at 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Menu descriptions, the services table, legend refused counts (700)."
+      },
+      "coupon": {
+        "displayName": "Coupon",
+        "purpose": "Performance names on the scene coupons."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Grade tags on findings."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Setup textarea, inline code, service names, legend counts."
+      },
+      "data-count": {
+        "displayName": "Data Count",
+        "purpose": "Connection count on each coupon."
+      },
+      "data-small": {
+        "displayName": "Data Small",
+        "purpose": "Line buttons, finding numbers, via PgBouncer."
+      },
+      "seat-number": {
+        "displayName": "Seat Number",
+        "purpose": "Row numbers in the house margin (SVG text); +N outside the wall in 700 red ink."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "The 3px ink rule on the selected tab. A rule, not elevation; the system has no shadows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve, token --ease."
+      },
+      {
+        "name": "state-change",
+        "value": "160ms",
+        "purpose": "Background and border colour changes on buttons. Nothing moves."
+      },
+      {
+        "name": "jump",
+        "value": "scrollIntoView smooth, block center",
+        "purpose": "Line buttons and citations scroll the setup line or the cited finding into view."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition none, scroll-behavior auto",
+        "purpose": "prefers-reduced-motion: reduce removes every transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "one-column",
+        "value": "900px"
+      },
+      {
+        "name": "compact",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the ink band: Examples, Share, Explain, each with a 16px stroke icon.",
+      "html": "<div class=\"ds-band\"><button class=\"ds-btn ds-btn-bar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font:700 0.9375rem/1 var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--shell,#1c2330);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-band{padding:8px 24px;background:var(--shell,#1c2330)}.ds-btn-bar{border-color:var(--on-shell-2,#b8c0cc);color:var(--on-shell,#eef1f4)}.ds-btn-bar:hover:not(:disabled){background:var(--shell-2,#2f3846)}.ds-btn-bar:focus-visible{outline-color:var(--on-shell,#eef1f4)}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The primary action inside a panel: Make a link, Copy link, Explain these pools.",
+      "html": "<button class=\"ds-btn ds-btn-ink\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Make a link</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font:700 0.9375rem/1 var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1))}.ds-btn:focus-visible{outline:2px solid var(--shell,#1c2330);outline-offset:2px}.ds-btn:disabled{opacity:.55;cursor:not-allowed}.ds-btn-ink{background:var(--ink,#1c2330);color:var(--sheet,#fbfbfc)}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "line-button",
+      "description": "Jumps to a line of the setup from a finding or problem.",
+      "html": "<button class=\"ds-line\">line 12</button>",
+      "css": ".ds-line{position:relative;min-height:26px;padding:0 8px;border:1px solid var(--ink-3,#5d6573);border-radius:0;background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);font:400 .75rem var(--mono,'Azeret Mono',ui-monospace,monospace);cursor:pointer}.ds-line::before{content:'';position:absolute;inset:-9px -2px}.ds-line:hover{border-color:var(--ink,#1c2330)}.ds-line:focus-visible{outline:2px solid var(--shell,#1c2330);outline-offset:2px}"
+    },
+    {
+      "name": "Setup Input",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "The YAML setup textarea in mono; border turns ink on focus.",
+      "html": "<textarea class=\"ds-code\" spellcheck=\"false\" wrap=\"off\">database:\n  max_connections: 200\n  reserved: 3\n  headroom: 10</textarea>",
+      "css": ".ds-code{width:100%;height:120px;padding:12px;border:1px solid var(--ink-3,#5d6573);border-radius:0;background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);font:400 .8125rem/1.6 var(--mono,'Azeret Mono',ui-monospace,monospace);resize:vertical}.ds-code:focus{border-color:var(--ink,#1c2330);outline:none}"
+    },
+    {
+      "name": "Performance Coupons",
+      "kind": "chip",
+      "refersTo": "coupon",
+      "description": "Three-way scene switch torn from one strip; the selected coupon is solid ink, over-limit counts in red.",
+      "html": "<div class=\"ds-coupons\" role=\"radiogroup\" aria-label=\"Situation\"><button class=\"ds-coupon\" role=\"radio\" aria-checked=\"false\"><span>Running now</span><strong>108</strong></button><button class=\"ds-coupon ds-over\" role=\"radio\" aria-checked=\"false\"><span>At autoscale maximum</span><strong>276</strong></button><button class=\"ds-coupon ds-over ds-on\" role=\"radio\" aria-checked=\"true\"><span>Deploying at maximum</span><strong>324</strong></button></div>",
+      "css": ".ds-coupons{display:inline-flex;flex-wrap:wrap;border:1px solid var(--ink,#1c2330)}.ds-coupon{display:grid;min-height:44px;padding:4px 12px;border:0;border-left:1px dashed var(--ink-3,#5d6573);border-radius:0;background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);font:400 .8125rem/1.5 var(--sans,'Hanken Grotesk',system-ui,sans-serif);text-align:left;cursor:pointer}.ds-coupon:first-child{border-left:0}.ds-coupon strong{font:700 1rem var(--mono,'Azeret Mono',ui-monospace,monospace)}.ds-coupon.ds-over strong{color:var(--red-ink,#a32520)}.ds-coupon.ds-on{background:var(--ink,#1c2330);color:var(--paper,#fff)}.ds-coupon.ds-on.ds-over strong{color:#ffb3ae}.ds-coupon:focus-visible{outline:2px solid var(--shell,#1c2330);outline-offset:2px}"
+    },
+    {
+      "name": "The House",
+      "kind": "custom",
+      "refersTo": "house-chart",
+      "description": "Signature: one 12px seat per connection on a 15px pitch, blocks by service, house seats solid ink, a 2px wall, refused seats in red frames keeping their service colour, and the legend of name plates.",
+      "html": "<div class=\"ds-house\"><svg viewBox=\"0 0 194 66\" width=\"194\" role=\"img\" aria-label=\"20 booked for 20 seats, 5 overbooked\"><text class=\"ds-rown\" x=\"36\" y=\"10\" text-anchor=\"end\">1</text><text class=\"ds-rown\" x=\"36\" y=\"25\" text-anchor=\"end\">11</text><rect x=\"44.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"59.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"74.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"89.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"104.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"119.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"134.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"149.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"164.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"179.5\" y=\"0.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"44.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"59.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b0\"/><rect x=\"74.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1\"/><rect x=\"89.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1\"/><rect x=\"104.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1\"/><rect x=\"119.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1\"/><rect x=\"134.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1 ds-into\"/><rect x=\"149.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-b1 ds-into\"/><rect x=\"164.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-house\"/><rect x=\"179.5\" y=\"15.5\" width=\"11\" height=\"11\" class=\"ds-seat ds-house\"/><line class=\"ds-wall\" x1=\"44\" x2=\"191\" y1=\"38\" y2=\"38\"/><text class=\"ds-rown ds-over\" x=\"36\" y=\"60\" text-anchor=\"end\">+5</text><g><rect class=\"ds-frame\" x=\"44\" y=\"50\" width=\"12\" height=\"12\"/><rect class=\"ds-b1\" x=\"47\" y=\"53\" width=\"6\" height=\"6\"/></g><g><rect class=\"ds-frame\" x=\"59\" y=\"50\" width=\"12\" height=\"12\"/><rect class=\"ds-b1\" x=\"62\" y=\"53\" width=\"6\" height=\"6\"/></g><g><rect class=\"ds-frame\" x=\"74\" y=\"50\" width=\"12\" height=\"12\"/><rect class=\"ds-b1\" x=\"77\" y=\"53\" width=\"6\" height=\"6\"/></g><g><rect class=\"ds-frame\" x=\"89\" y=\"50\" width=\"12\" height=\"12\"/><rect class=\"ds-b1\" x=\"92\" y=\"53\" width=\"6\" height=\"6\"/></g><g><rect class=\"ds-frame\" x=\"104\" y=\"50\" width=\"12\" height=\"12\"/><rect class=\"ds-b1\" x=\"107\" y=\"53\" width=\"6\" height=\"6\"/></g></svg></div><ul class=\"ds-legend\"><li><span class=\"ds-sw ds-b0\"></span><b>api</b><span class=\"ds-m\">12</span></li><li><span class=\"ds-sw ds-b1\"></span><b>worker</b><span class=\"ds-m\">11</span><span class=\"ds-ref\">5 refused</span></li><li><span class=\"ds-sw ds-house\"></span><b>Superuser only</b><span class=\"ds-m\">2</span></li><li class=\"ds-is-over\"><span class=\"ds-sw ds-sw-over\"><span></span></span><b>Refused</b><span class=\"ds-m\">5</span></li></ul>",
+      "css": ".ds-house{padding:16px;border:1px solid var(--rule,#c4c9d1);background:var(--chart,#eef1f4);overflow-x:auto}.ds-rown{fill:var(--ink-3,#5d6573);font-family:var(--mono,'Azeret Mono',ui-monospace,monospace);font-size:11px}.ds-rown.ds-over{fill:var(--red-ink,#a32520);font-weight:700}.ds-seat{stroke:var(--ink,#1c2330);stroke-width:1}.ds-into{stroke-dasharray:2 2;stroke-width:1.5}.ds-house .ds-seat.ds-house{fill:var(--ink,#1c2330)}.ds-frame{fill:var(--paper,#fff);stroke:var(--red,#c62f2a);stroke-width:2}.ds-wall{stroke:var(--ink,#1c2330);stroke-width:2}.ds-b0{fill:var(--blk-0,#2f7d7a);background:var(--blk-0,#2f7d7a)}.ds-b1{fill:var(--blk-1,#7a4a7a);background:var(--blk-1,#7a4a7a)}.ds-legend{display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0 0;padding:0;list-style:none;font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif);color:var(--ink,#1c2330)}.ds-legend li{display:flex;align-items:center;gap:8px}.ds-sw{display:inline-block;width:12px;height:12px;border:1px solid var(--ink,#1c2330)}.ds-sw.ds-house{background:var(--ink,#1c2330)}.ds-sw-over{display:inline-grid;place-items:center;border:2px solid var(--red,#c62f2a);background:var(--paper,#fff)}.ds-sw-over span{width:4px;height:4px;background:var(--ink-3,#5d6573)}.ds-m{font-family:var(--mono,'Azeret Mono',ui-monospace,monospace);font-size:.8125rem}.ds-ref{color:var(--red-ink,#a32520);font-size:.875rem;font-weight:700}.ds-is-over{color:var(--red-ink,#a32520);font-weight:700}"
+    },
+    {
+      "name": "Verdict Band",
+      "kind": "card",
+      "refersTo": "verdict-band",
+      "description": "2px ink frame, one sign word, the verdict sentence, and three counts.",
+      "html": "<section class=\"ds-verdict\"><div class=\"ds-vt\"><p class=\"ds-sign\">Overbooked</p><h2>Postgres will refuse connections</h2><p class=\"ds-line2\">In at least one situation the services open more connections than the database accepts.</p></div><dl class=\"ds-facts\"><div><dd>197</dd><dt>Seats Postgres accepts</dt></div><div class=\"ds-hot\"><dd>324</dd><dt>Most taken at once</dt></div><div><dd>2</dd><dt>Findings</dt></div></dl></section>",
+      "css": ".ds-verdict{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);border:2px solid var(--ink,#1c2330);background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif)}.ds-vt{display:grid;gap:8px;padding:24px}.ds-sign{margin:0;font-size:clamp(2.5rem,4vw,3.5rem);font-weight:700;line-height:1;color:var(--red-ink,#a32520)}.ds-vt h2{margin:0;font-size:clamp(1.5rem,1.1rem + 1vw,2.125rem);line-height:1.15}.ds-line2{margin:0;color:var(--ink-2,#444c59)}.ds-facts{display:grid;align-content:center;margin:0;padding:12px 24px;border-left:1px solid var(--rule,#c4c9d1)}.ds-facts div{display:flex;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule-2,#e0e3e8)}.ds-facts div:last-child{border-bottom:0}.ds-facts dt{color:var(--ink-2,#444c59)}.ds-facts dd{min-width:3ch;margin:0;font-size:1.1875rem;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}.ds-hot dd{color:var(--red-ink,#a32520)}"
+    },
+    {
+      "name": "Grade Tag",
+      "kind": "chip",
+      "refersTo": "grade-over",
+      "description": "A finding's grade in words: red filled only for Postgres refuses; ink filled for broken and waits; outlined for idle and notes.",
+      "html": "<span class=\"ds-grade ds-g-over\">Postgres refuses</span> <span class=\"ds-grade ds-g-ink\">Requests wait</span> <span class=\"ds-grade ds-g-waste\">Idle connections</span> <span class=\"ds-grade ds-g-note\">Worth knowing</span>",
+      "css": ".ds-grade{display:inline-block;padding:0 8px;border:1px solid var(--ink,#1c2330);border-radius:0;font:700 .8125rem/1.5 var(--sans,'Hanken Grotesk',system-ui,sans-serif)}.ds-g-over{border-color:var(--red,#c62f2a);background:var(--red,#c62f2a);color:var(--paper,#fff)}.ds-g-ink{background:var(--ink,#1c2330);color:var(--paper,#fff)}.ds-g-waste{border-color:var(--ink-3,#5d6573);color:var(--ink,#1c2330)}.ds-g-note{border-color:var(--rule,#c4c9d1);color:var(--ink-2,#444c59)}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab-selected",
+      "description": "Share and Explain: two full-width tabs, the selected one marked by a 3px inset ink rule.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\" class=\"ds-on\">Share</button><button role=\"tab\" aria-selected=\"false\">Explain</button></div>",
+      "css": ".ds-tabs{display:flex;border:1px solid var(--rule,#c4c9d1)}.ds-tabs button{flex:1;min-height:44px;border:0;border-radius:0;background:var(--sheet-2,#f0f2f5);color:var(--ink-2,#444c59);font:700 1rem var(--sans,'Hanken Grotesk',system-ui,sans-serif);cursor:pointer}.ds-tabs button+button{border-left:1px solid var(--rule,#c4c9d1)}.ds-tabs button.ds-on{background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);box-shadow:inset 0 3px 0 var(--ink,#1c2330)}.ds-tabs button:focus-visible{outline:2px solid var(--shell,#1c2330);outline-offset:2px}"
+    },
+    {
+      "name": "Examples Menu",
+      "kind": "nav",
+      "refersTo": "menu",
+      "description": "Examples dropdown under the header: a sheet with a 1px ink border; items tint on hover and focus.",
+      "html": "<ul class=\"ds-menu\"><li><button><strong>A shop on one Postgres</strong><span>Fits on a normal day, goes over during a deploy.</span></button></li><li><button><strong>Behind PgBouncer</strong><span>Transaction mode in front of the database.</span></button></li></ul>",
+      "css": ".ds-menu{width:min(380px,90vw);margin:0;padding:4px 0;list-style:none;border:1px solid var(--ink,#1c2330);background:var(--sheet,#fbfbfc);color:var(--ink,#1c2330);font-family:var(--sans,'Hanken Grotesk',system-ui,sans-serif)}.ds-menu button{display:grid;gap:4px;width:100%;padding:12px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}.ds-menu button span{color:var(--ink-2,#444c59);font-size:.875rem}.ds-menu button:hover,.ds-menu button:focus-visible{background:var(--shell-tint,#e4e8ee);outline:2px solid var(--shell,#1c2330);outline-offset:-2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Box-Office Plan",
+    "overview": "Poolside treats a Postgres database as a theatre with a fixed number of seats and every service as a party that books a block of them for each process on each instance, whether anyone sits in them or not. The page is the box office's seating plan for one night. A dark ink header band runs across the top; below it lies a pale grey ground with white sheet panels in 1px rules. The working instrument is the house: a strict grid of small square seats on pale blue-grey chart paper, one seat per connection Postgres accepts, filled in booking order by coloured service blocks, then the seats kept free, then the superuser's house seats at the back. Every ticket sold past the last seat is printed below a 2px ink wall as an overbooked seat in a red frame, with the count hung in the margin. Three performances (Running now, At autoscale maximum, Deploying at maximum) are coupons torn from one strip above the chart.\n\nThe world is chart paper, ink and six muted block colours. Sentences are Hanken Grotesk; everything taken from the setup or counted (service names, settings, seat counts, line numbers, row numbers) is Azeret Mono. The page is dense and operational and recomputes as the engineer types. It refuses the category default for this problem: a progress bar filling toward a limit. Exact length means exact quantity: a seat is one connection, and seats never shrink to make a bigger house fit.\n\nColour has one owner. Overbooked red belongs to connections Postgres refuses and to the findings that cause it. Block colours only tell services apart and never carry a state. Everything else is ink on paper, sheet and chart, and every state also says its word.",
+    "keyCharacteristics": [
+      "Ink header band; pale grey ground; white sheet panels with 1px rules; square corners everywhere.",
+      "The house: 12px seats on a 15px pitch, rows in multiples of five, the first connection number of each row in the left margin, a 2px ink wall, refused seats outside it.",
+      "State carried by outline and dash, not only hue: dashed outline for seats kept free, solid ink for house seats, a red frame for refused seats.",
+      "One owned colour (red for refused), always beside a word or a count.",
+      "Two faces with fixed roles: Hanken Grotesk for sentences, Azeret Mono for anything from the setup and for counts in the chart, legend and table.",
+      "No shadows, no gradients, no rounded corners, no green."
+    ],
+    "rules": [
+      {
+        "name": "The Overbooked Red Rule",
+        "body": "Red means Postgres refuses the connection: the refused seats and their margin count, over-limit coupon counts, the \"Overbooked\" sign, the refused counts in the legend and the \"Postgres refuses\" tag. A broken feature, a pool that makes requests wait, a setup problem or an error is never red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Block Colour Rule",
+        "body": "A block colour names a service and nothing else. It never marks a state, a warning, a hover or a selection, and a service keeps the same colour in the house, the legend and the table.",
+        "section": "colors"
+      },
+      {
+        "name": "The Word Beside It Rule",
+        "body": "No colour tells a state alone. Every coloured block has a name plate and a count in the legend; refused seats have \"+N\" in the margin and \"N refused\" in the legend; every finding carries its grade in words; waits and undersized pools in the table say \"too many\" and \"(has N)\".",
+        "section": "colors"
+      },
+      {
+        "name": "The Off The Setup Rule",
+        "body": "Anything read from the setup (a service name, a setting, a line number) and every count in the house, legend, coupons and table is Azeret Mono; every sentence Poolside writes is Hanken Grotesk. The verdict figures are the one count set in the sans, at headline size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Only 400 and 700 are loaded for either face. Rank is carried by those two weights and by size, never by an in-between weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Seat Rule",
+        "body": "A seat is one connection (or one fixed unit of connections, stated in the intro). Seats keep their 12px size at every width; the house never scales down to fit.",
+        "section": "layout"
+      },
+      {
+        "name": "The Booking Order Rule",
+        "body": "Seats fill in the order the services are listed, then the seats kept free, then the superuser's house seats at the back. Whatever arrives last is what Postgres refuses, so the refused seats outside the wall carry the colours of the services listed last.",
+        "section": "layout"
+      },
+      {
+        "name": "The Seams Not Shadows Rule",
+        "body": "Sections are separated by 1px rules and tone (sheet against sheet-2 against chart), never by shadow or lift.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Seat State Rule",
+        "body": "A seat's state is told by its outline and dash as well as its fill: solid outline for booked and empty, dashed for kept free, a red frame for refused. A screen with the colours removed still reads.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do draw connections as seats: one 12px square per connection on a 15px pitch, rows in multiples of five, the first connection number of each row in the margin.",
+      "Do fill seats in booking order (services as listed, then kept free, then house seats) and put every refused ticket outside a 2px ink wall with its count beside it.",
+      "Do keep a refused seat's service colour inside its red frame, so the reader sees whose connections are turned away.",
+      "Do keep red for connections Postgres refuses and the findings that cause them, and put a word or count beside every use.",
+      "Do give each service one block colour in listed order and use it identically in the house, the legend and the table.",
+      "Do set anything from the setup and every count in the chart, coupons, legend and table in Azeret Mono, a step below the surrounding text.",
+      "Do keep every corner square, every rule 1px (2px for the verdict frame and the wall) and controls at a 44px minimum height (or a 44px hit area)."
+    ],
+    "donts": [
+      "Don't draw the budget as a progress bar or gauge filling toward a limit.",
+      "Don't shrink seats to fit a bigger house; fewer per row, or one seat per stated unit.",
+      "Don't use a block colour to mark a state, a warning or a selection.",
+      "Don't use red for setup problems, errors, waits or broken features; those are ink, told by their words.",
+      "Don't use green, or any colour, for a house that fits: \"Seated\" is ink.",
+      "Don't add shadows, gradients or rounded corners; the one inset 3px rule on the selected tab is a rule.",
+      "Don't set any text at a weight other than 400 or 700."
+    ]
+  }
+}

@@ -14,7 +14,11 @@ function useCols(): [React.RefObject<HTMLDivElement | null>, number] {
   useEffect(() => {
     const el = ref.current
     if (!el) return
-    const fit = () => setCols(Math.max(10, Math.min(40, Math.floor((el.clientWidth - 2 * 8 - MARGIN) / STEP / 5) * 5)))
+    const fit = () => {
+      const cs = getComputedStyle(el)
+      const inner = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+      setCols(Math.max(10, Math.min(40, Math.floor((inner - MARGIN) / STEP / 5) * 5)))
+    }
     fit()
     const ro = new ResizeObserver(fit)
     ro.observe(el)
