@@ -12,9 +12,8 @@
   },
   "dependencies": {
     "@poolside/core": "*",
-    "@fontsource/red-hat-mono": "^5.2.0",
-    "@fontsource/sofia-sans": "^5.2.0",
-    "@fontsource/sofia-sans-condensed": "^5.3.1",
+    "@fontsource/azeret-mono": "^5.2.0",
+    "@fontsource/hanken-grotesk": "^5.2.0",
     "lucide-react": "^1.90.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

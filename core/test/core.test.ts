@@ -55,7 +55,7 @@ describe('findings', () => {
   it('bouncer: transaction mode breaks LISTEN', () => {
     const r = ex('bouncer')
     expect(r.findings.map((f) => f.id)).toEqual(['session-reports'])
-    expect(r.verdict).toBe('over')
+    expect(r.verdict).toBe('broken')
   })
 
   it('starved: requests queue, with the pool size that fixes it', () => {

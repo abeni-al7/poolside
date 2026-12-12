@@ -1,0 +1,47 @@
+:root {
+  /* The box-office plan: pale chart paper, ink outlines. */
+  --ground: #e3e6ea;
+  --sheet: #fbfbfc;
+  --sheet-2: #f0f2f5;
+  --paper: #ffffff;
+  --chart: #eef1f4;
+  --rule: #c4c9d1;
+  --rule-2: #e0e3e8;
+  --seat-rule: #9aa2ae;
+
+  --ink: #1c2330;
+  --ink-2: #444c59;
+  --ink-3: #5d6573;
+
+  /* The header band. */
+  --shell: #1c2330;
+  --shell-2: #2f3846;
+  --shell-tint: #e4e8ee;
+  --on-shell: #eef1f4;
+  --on-shell-2: #b8c0cc;
+
+  /* One colour per service block, only to tell services apart. */
+  --blk-0: #2f7d7a;
+  --blk-1: #7a4a7a;
+  --blk-2: #8a6414;
+  --blk-3: #44608f;
+  --blk-4: #5e6f3a;
+  --blk-5: #9a5a44;
+
+  /* Overbooked red: connections Postgres refuses, and findings that cause it. Only that. */
+  --red: #c62f2a;
+  --red-ink: #a32520;
+  --red-tint: #f9e0de;
+
+  --sans: 'Hanken Grotesk', system-ui, sans-serif;
+  --mono: 'Azeret Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}

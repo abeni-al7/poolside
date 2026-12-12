@@ -21,7 +21,7 @@ function main(argv: string[]): number {
   else process.stdout.write(textReport(r))
   if (r.verdict === 'empty') return 2
   if (failOn === 'never') return 0
-  return r.verdict === 'over' || (failOn === 'strained' && r.verdict === 'strained') ? 1 : 0
+  return r.verdict === 'over' || r.verdict === 'broken' || (failOn === 'strained' && r.verdict === 'strained') ? 1 : 0
 }
 
 function usage(): number {
